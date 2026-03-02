@@ -19,7 +19,7 @@ Why: Oscar needs a simple way to log projects as he has low drive and will not m
 Oscar wants to quickly note his progress so he can remember and continue later.
 > * Functional Requirements
 >>  * [FR-2.1: Allow users to add progress notes to project(s)](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/3)
-> > * FR-2.2: Display most recent progress update when viewing a project
+> > * [FR-2.2: Display most recent progress update when viewing a project](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/4)
 > * Non-Functional Requirements
 >>  * NFR-2.1: Progress updates should save and appear quickly
 Why: Oscar wants quick updates during short breaks, delays will discourage useage.
