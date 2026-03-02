@@ -45,3 +45,7 @@ Oscar wants reminders to revisit hobbies and complete projects
 > > * [FR-5.2: notify user when a reminder is due](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/10)
 > * Non-Functional Requirements
 >>  * [NFR-5.1: Reminder notifications to have at least 95% delivery success, reliable notifications](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/15)
+
+**Constraints**
+* The UI will be console-based.
+* Use dotnet latest version (10 currently)
