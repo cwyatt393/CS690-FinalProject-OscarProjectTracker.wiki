@@ -65,4 +65,5 @@ Oscar wants reminders to revisit hobbies and complete projects
 
 **Prototype**
 
-[Excalibur_Drawing_Prototype](https://excalidraw.com/#json=CB4hNuvMAb8fISOvvZEql,KOdJgaDzHmeS9eavCcmgpA)
+<img width="773" height="687" alt="image" src="https://github.com/user-attachments/assets/23b6b257-d21b-441f-9bc2-30de4d7853d1" />
+
