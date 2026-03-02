@@ -54,7 +54,7 @@ Oscar wants reminders to revisit hobbies and complete projects
 **Prioritization Rationale**
 * Why UC1 and UC2 are High Priority
 > * These directly address Oscar’s core pain points: forgetting where he left off, losing track of projects, and needing a single place to log progress.
-> Without these, the system fails its primary purpose.
+> These make up the software's primary purpose.
 * Why UC3 and UC4 are Medium Priority
 > * They improve organization and visibility but are not required for the system to function as a basic tracker.
 * Why UC5 is Low Priority
