@@ -52,12 +52,12 @@ Oscar wants reminders to revisit hobbies and complete projects
 * Use dotnet latest version (10 currently)
 
 **Prioritization Rationale**
-* Why UC 1 and UC 2 are High Priority
+* Why UC1 and UC2 are High Priority
 > * These directly address Oscar’s core pain points: forgetting where he left off, losing track of projects, and needing a single place to log progress.
 > Without these, the system fails its primary purpose.
-* Why UC 3 and UC 4 are Medium Priority
+* Why UC3 and UC4 are Medium Priority
 > * They improve organization and visibility but are not required for the system to function as a basic tracker.
-* Why UC 5 is Low Priority
+* Why UC5 is Low Priority
 > * Reminders are helpful but not essential. Oscar’s main issue is tracking, not scheduling.
 * Why FRs and NFRs follow the same priority
 > * The functional requirements inherit the priority of their use case because they support that use case.
