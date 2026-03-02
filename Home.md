@@ -9,7 +9,7 @@ We create a software that helps the user organize, track, and manage progress of
 * UC1: Track Hobby Projects
 > Oscar wants to log each hobby and track progress on individual projects.
 > * Functional Requirements
->>  * FR-1.1: Allow users to create a new hobby category (i.e. painting, guitar, woodworking)
+>>  * [FR-1.1: Allow users to create a new hobby category (i.e. painting, guitar, woodworking)](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/1)
 > > * FR-1.2: Allow users to create, edit and delete projects within each hobby.
 > * Non-Functional Requirements
 >>  * NFR-1.1: The user shall be able to create a new project in under 3 steps to encourage use.
