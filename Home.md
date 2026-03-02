@@ -28,7 +28,7 @@ Why: Oscar wants quick updates during short breaks, delays will discourage useag
 Oscar wants to store and organize bookmarks and resources. 
 > * Functional Requirements
 >>  * [FR-3.1: users can attach or link external resources to a project](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/5)
-> > * FR-3.2: users can organize resources using folders or tags
+> > * [FR-3.2: users can organize resources using folders or tags](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/6)
 > * Non-Functional Requirements
 >>  * NFR-3.1: Able to add new resource types without major changes, easily maintainable.
 Why: Oscar uses several types of materials (bookmarks, sketches, etc.), so it must evolve easily.
