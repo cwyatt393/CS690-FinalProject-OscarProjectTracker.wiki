@@ -44,5 +44,4 @@ Oscar wants reminders to revisit hobbies and complete projects
 >>  * [FR-5.1: user can set reminders for specific projects or hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/9)
 > > * [FR-5.2: notify user when a reminder is due](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/10)
 > * Non-Functional Requirements
->>  * NFR-5.1: Reminder notifications to have at least 95% delivery success, reliable notifications. 
-Why: Reminders are only useful if they reach the user and Oscar appears to have a hard time remembering.
+>>  * [NFR-5.1: Reminder notifications to have at least 95% delivery success, reliable notifications](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/15)
