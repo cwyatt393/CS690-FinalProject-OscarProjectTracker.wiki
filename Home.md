@@ -9,42 +9,42 @@ We create a software that helps the user organize, track, and manage progress of
 * UC1: Track Hobby Projects
 > Oscar wants to log each hobby and track progress on individual projects.
 > * Functional Requirements
->>  * [FR-1.1: Allow users to create a new hobby category (i.e. painting, guitar, woodworking)](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/1)
-> > * [FR-1.2: Allow users to create, edit and delete projects within each hobby](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/2)
+>>  * [FR-1.1: Allow users to create a new hobby category (i.e. painting, guitar, woodworking)](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/1) (High)
+> > * [FR-1.2: Allow users to create, edit and delete projects within each hobby](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/2) (High)
 > * Non-Functional Requirements
->>  * [NFR-1.1: The user shall be able to create a new project in under 3 steps to encourage use](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/11)
+>>  * [NFR-1.1: The user shall be able to create a new project in under 3 steps to encourage use](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/11) (High)
 
 * UC2: Record Progress
 Oscar wants to quickly note his progress so he can remember and continue later.
 > * Functional Requirements
->>  * [FR-2.1: Allow users to add progress notes to project(s)](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/3)
-> > * [FR-2.2: Display most recent progress update when viewing a project](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/4)
+>>  * [FR-2.1: Allow users to add progress notes to project(s)](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/3) (High)
+> > * [FR-2.2: Display most recent progress update when viewing a project](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/4) (High)
 > * Non-Functional Requirements
->>  * [NFR-2.1: Progress updates should save and appear quickly](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/12)
+>>  * [NFR-2.1: Progress updates should save and appear quickly](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/12) (High)
 
 * UC3: Organize External Resources
 Oscar wants to store and organize bookmarks and resources. 
 > * Functional Requirements
->>  * [FR-3.1: users can attach or link external resources to a project](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/5)
-> > * [FR-3.2: users can organize resources using folders or tags](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/6)
+>>  * [FR-3.1: users can attach or link external resources to a project](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/5) (Medium)
+> > * [FR-3.2: users can organize resources using folders or tags](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/6) (Medium)
 > * Non-Functional Requirements
->>  * [NFR-3.1: Able to add new resource types without major changes, easily maintainable](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/13)
+>>  * [NFR-3.1: Able to add new resource types without major changes, easily maintainable](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/13) (Medium)
 
 * UC4: View projects in a single dashboard
 Oscar wants a consolidated view of everything he is working on.
 > * Functional Requirements
->>  * [FR-4.1: provide a dashboard listing all active projects across all hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/7) 
-> > * [FR-4.2: allow sorting and filtering by hobby, last updated date, or priority](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/8)
+>>  * [FR-4.1: provide a dashboard listing all active projects across all hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/7) (Medium) 
+> > * [FR-4.2: allow sorting and filtering by hobby, last updated date, or priority](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/8) (Medium)
 > * Non-Functional Requirements
->>  * [NFR-4.1: The dashboard should be scalable and quickly load the dashboard even with many projects](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/14)
+>>  * [NFR-4.1: The dashboard should be scalable and quickly load the dashboard even with many projects](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/14) (Medium)
 
 * UC5: Set Reminders of goals for hobbies and projects
 Oscar wants reminders to revisit hobbies and complete projects
 > * Functional Requirements
->>  * [FR-5.1: user can set reminders for specific projects or hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/9)
-> > * [FR-5.2: notify user when a reminder is due](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/10)
+>>  * [FR-5.1: user can set reminders for specific projects or hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/9) (Low)
+> > * [FR-5.2: notify user when a reminder is due](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/10) (Low)
 > * Non-Functional Requirements
->>  * [NFR-5.1: Reminder notifications to have at least 95% delivery success, reliable notifications](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/15)
+>>  * [NFR-5.1: Reminder notifications to have at least 95% delivery success, reliable notifications](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/15) (Low)
 
 **Constraints**
 * The UI will be console-based.
