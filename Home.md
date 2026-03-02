@@ -45,7 +45,7 @@ Why: Oscar has many hobbies and could accumulate many projects over time.
 * UC5: Set Reminders of goals for hobbies and projects
 Oscar wants reminders to revisit hobbies and complete projects
 > * Functional Requirements
->>  * FR-5.1: user can set reminders for specific projects or hobbies
+>>  * [FR-5.1: user can set reminders for specific projects or hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/9)
 > > * FR-5.2: notify user when a reminder is due
 > * Non-Functional Requirements
 >>  * NFR-5.1: Reminder notifications to have at least 95% delivery success, reliable notifications. 
