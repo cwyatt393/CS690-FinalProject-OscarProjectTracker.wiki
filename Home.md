@@ -62,3 +62,7 @@ Oscar wants reminders to revisit hobbies and complete projects
 * Why FRs and NFRs follow the same priority
 > * The functional requirements inherit the priority of their use case because they support that use case.
 > * The non-functional requirements are prioritized based on how critical they are to usability and software success.
+
+**Prototype**
+
+[Excalibur_Drawing_Prototype](https://excalidraw.com/#json=CB4hNuvMAb8fISOvvZEql,KOdJgaDzHmeS9eavCcmgpA)
