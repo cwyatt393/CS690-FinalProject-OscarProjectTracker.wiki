@@ -37,7 +37,7 @@ Why: Oscar uses several types of materials (bookmarks, sketches, etc.), so it mu
 Oscar wants a consolidated view of everything he is working on.
 > * Functional Requirements
 >>  * [FR-4.1: provide a dashboard listing all active projects across all hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/7) 
-> > * FR-4.2: allow sorting and filtering by hobby, last updated date, or priority
+> > * [FR-4.2: allow sorting and filtering by hobby, last updated date, or priority](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/8)
 > * Non-Functional Requirements
 >>  * NFR-4.1: The dashboard should be scalable and quickly load the dashboard even with many projects.
 Why: Oscar has many hobbies and could accumulate many projects over time.
