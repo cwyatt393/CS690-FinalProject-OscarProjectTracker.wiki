@@ -1,0 +1,52 @@
+Welcome to the CS690-FinalProject-OscarProjectTracker wiki!
+
+Scenario: A Day in the Life of Oscar
+
+**Business Requirement**
+We create a software that helps the user organize, track, and manage progress of all their hobbies and projects, enabling them to easily resume activities, store resources, and maintain engagement.
+
+**Use Cases**
+* UC1: Track Hobby Projects
+> Oscar wants to log each hobby and track progress on individual projects.
+> * Functional Requirements
+>>  * FR-1.1: Allow users to create a new hobby category (i.e. painting, guitar, woodworking)
+> > * FR-1.2: Allow users to create, edit and delete projects within each hobby.
+> * Non-Functional Requirements
+>>  * NFR-1.1: The user shall be able to create a new project in under 3 steps to encourage use.
+Why: Oscar needs a simple way to log projects as he has low drive and will not maintain it.
+
+* UC2: Record Progress
+Oscar wants to quickly note his progress so he can remember and continue later.
+> * Functional Requirements
+>>  * FR-2.1: Allow users to add progress notes to project(s)
+> > * FR-2.2: Display most recent progress update when viewing a project
+> * Non-Functional Requirements
+>>  * NFR-2.1: Progress updates should save and appear quickly
+Why: Oscar wants quick updates during short breaks, delays will discourage useage.
+
+* UC3: Organize External Resources
+Oscar wants to store and organize bookmarks and resources. 
+> * Functional Requirements
+>>  * FR-3.1: users can attach or link external resources to a project
+> > * FR-3.2: users can organize resources using folders or tags
+> * Non-Functional Requirements
+>>  * NFR-3.1: Able to add new resource types without major changes, easily maintainable.
+Why: Oscar uses several types of materials (bookmarks, sketches, etc.), so it must evolve easily.
+
+* UC4: View projects in a single dashboard
+Oscar wants a consolidated view of everything he is working on.
+> * Functional Requirements
+>>  * FR-4.1: provide a dashboard listing all active projects across all hobbies 
+> > * FR-4.2: allow sorting and filtering by hobby, last updated date, or priority
+> * Non-Functional Requirements
+>>  * NFR-4.1: The dashboard should be scalable and quickly load the dashboard even with many projects.
+Why: Oscar has many hobbies and could accumulate many projects over time.
+
+* UC5: Set Reminders of goals for hobbies and projects
+Oscar wants reminders to revisit hobbies and complete projects
+> * Functional Requirements
+>>  * FR-5.1: user can set reminders for specific projects or hobbies
+> > * FR-5.2: notify user when a reminder is due
+> * Non-Functional Requirements
+>>  * NFR-5.1: Reminder notifications to have at least 95% delivery success, reliable notifications. 
+Why: Reminders are only useful if they reach the user and Oscar appears to have a hard time remembering.
