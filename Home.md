@@ -10,9 +10,9 @@ We create a software that helps the user organize, track, and manage progress of
 > Oscar wants to log each hobby and track progress on individual projects.
 > * Functional Requirements
 >>  * [FR-1.1: Allow users to create a new hobby category (i.e. painting, guitar, woodworking)](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/1)
-> > * [FR-1.2: Allow users to create, edit and delete projects within each hobby.](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/2)
+> > * [FR-1.2: Allow users to create, edit and delete projects within each hobby](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/2)
 > * Non-Functional Requirements
->>  * [NFR-1.1: The user shall be able to create a new project in under 3 steps to encourage use.](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/11)
+>>  * [NFR-1.1: The user shall be able to create a new project in under 3 steps to encourage use](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/11)
 
 * UC2: Record Progress
 Oscar wants to quickly note his progress so he can remember and continue later.
@@ -36,8 +36,7 @@ Oscar wants a consolidated view of everything he is working on.
 >>  * [FR-4.1: provide a dashboard listing all active projects across all hobbies](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/7) 
 > > * [FR-4.2: allow sorting and filtering by hobby, last updated date, or priority](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/8)
 > * Non-Functional Requirements
->>  * NFR-4.1: The dashboard should be scalable and quickly load the dashboard even with many projects.
-Why: Oscar has many hobbies and could accumulate many projects over time.
+>>  * [NFR-4.1: The dashboard should be scalable and quickly load the dashboard even with many projects](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/issues/14)
 
 * UC5: Set Reminders of goals for hobbies and projects
 Oscar wants reminders to revisit hobbies and complete projects
