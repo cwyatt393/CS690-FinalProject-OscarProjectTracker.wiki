@@ -1,6 +1,27 @@
 Welcome to the CS690-FinalProject-OscarProjectTracker wiki!
 
-Scenario: A Day in the Life of Oscar
+**Scenario: A Day in the Life of Oscar**
+
+Morning
+
+Oscar sits at his workbench, surrounded by paints, brushes, and unfinished miniatures from his tabletop gaming collection. “Did I finish that dragon figurine last week?” he wonders, flipping through a notebook filled with sketches and half-completed ideas.
+
+Late Morning
+
+During a coffee break, Oscar chats with a friend who mentions their progress in learning the guitar. “I’ve been practicing 20 minutes a day,” they say. Oscar feels inspired to pick up his guitar again but can’t remember where he left off with his last song.
+
+Lunch
+
+At lunch, Oscar browses online for woodworking tutorials, another hobby he’s been meaning to revisit. He bookmarks a few pages but realizes he has dozens of other bookmarks from unrelated projects. “I should organize all these resources,” he mutters.
+
+Afternoon
+
+Back home, Oscar finds an old sketchbook filled with doodles he’d forgotten about. “I should keep better track of my projects,” he thinks, imagining a single place where he could log all his hobbies and progress.
+
+Evening
+
+Before bed, Oscar reflects on his creative pursuits: painting miniatures, playing the guitar, woodworking, and sketching. “I love having so many hobbies, but it’s hard to keep track of everything I’ve started and what I want to finish,” he sighs, resolving to get more organized.
+
 
 **Business Requirement**
 
