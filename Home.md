@@ -25,7 +25,7 @@ Before bed, Oscar reflects on his creative pursuits: painting miniatures, playin
 
 **Business Requirement**
 
-We create a software that helps the user organize, track, and manage progress of all their hobbies and projects, enabling them to easily resume activities, store resources, and maintain engagement.
+Create a software that helps the user organize, track, and manage progress of all their hobbies and projects, enabling them to easily resume activities, store resources, and maintain engagement.
 
 **Use Cases**
 * UC1: Track Hobby Projects (High-Priority)
