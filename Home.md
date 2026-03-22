@@ -91,34 +91,3 @@ Create a software that shall allow the user to organize, track, and manage progr
 **Prototype**
 
 <img width="773" height="687" alt="image" src="https://github.com/user-attachments/assets/23b6b257-d21b-441f-9bc2-30de4d7853d1" />
-
-**Domain Model**
-
-<img width="545" height="432" alt="image" src="https://github.com/user-attachments/assets/57b20d25-0497-4103-bc9d-edf7f9dda18c" />
-
-**Activity Diagrams**
-
-* UC1: Track Hobby Projects
-<img width="217" height="845" alt="image" src="https://github.com/user-attachments/assets/8d5ec531-df8d-4ca8-90e5-978d7a50cf75" />
-
-
-* UC2: Record Progress
-<img width="387" height="697" alt="image" src="https://github.com/user-attachments/assets/60f2d831-d602-4e3c-96b3-216d07403f35" />
-
-
-* UC3: Organize External Resources
-<img width="343" height="756" alt="image" src="https://github.com/user-attachments/assets/3069fda2-bcc6-412c-9fb1-1f5f33d6679f" />
-
-
-* UC4: View projects in a single dashboard
-<img width="575" height="756" alt="image" src="https://github.com/user-attachments/assets/e7167f44-b14f-41aa-bef9-6d4bbeb94480" />
-
-
-* UC5: Set Reminders of goals for hobbies and projects
-<img width="437" height="788" alt="image" src="https://github.com/user-attachments/assets/66649efe-a6a7-4317-a4a1-406ecf3616f8" />
-
-**Architecture**
-
-[Architecture](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/wiki/Architecture)
-
-
