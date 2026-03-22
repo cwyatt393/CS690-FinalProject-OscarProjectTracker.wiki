@@ -110,7 +110,7 @@ Create a software that shall allow the user to organize, track, and manage progr
 
 
 * UC4: View projects in a single dashboard
-
+<img width="575" height="756" alt="image" src="https://github.com/user-attachments/assets/e7167f44-b14f-41aa-bef9-6d4bbeb94480" />
 
 
 * UC5: Set Reminders of goals for hobbies and projects
