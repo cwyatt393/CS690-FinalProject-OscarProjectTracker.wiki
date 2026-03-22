@@ -118,6 +118,6 @@ Create a software that shall allow the user to organize, track, and manage progr
 
 **Architecture**
 
-<img width="516" height="891" alt="image" src="https://github.com/user-attachments/assets/cade05a0-c8cc-4249-b619-5fc33d4bef2a" />
+[<img width="516" height="891" alt="image" src="Architecture" />](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/wiki/Architecture)
 
 
