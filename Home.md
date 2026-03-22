@@ -117,6 +117,7 @@ Create a software that shall allow the user to organize, track, and manage progr
 <img width="437" height="788" alt="image" src="https://github.com/user-attachments/assets/66649efe-a6a7-4317-a4a1-406ecf3616f8" />
 
 **Architecture**
+
 <img width="506" height="902" alt="image" src="https://github.com/user-attachments/assets/d37ec221-56fc-46a6-8ef8-dd8ab53986e8" />
 
 
