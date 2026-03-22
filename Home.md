@@ -88,6 +88,3 @@ Create a software that shall allow the user to organize, track, and manage progr
 > * The functional requirements inherit the priority of their use case because they support that use case.
 > * The non-functional requirements are prioritized based on how critical they are to usability and software success.
 
-**Prototype**
-
-<img width="773" height="687" alt="image" src="https://github.com/user-attachments/assets/23b6b257-d21b-441f-9bc2-30de4d7853d1" />
