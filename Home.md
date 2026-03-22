@@ -106,7 +106,7 @@ Create a software that shall allow the user to organize, track, and manage progr
 
 
 * UC3: Organize External Resources
-
+<img width="343" height="756" alt="image" src="https://github.com/user-attachments/assets/3069fda2-bcc6-412c-9fb1-1f5f33d6679f" />
 
 
 * UC4: View projects in a single dashboard
