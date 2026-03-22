@@ -92,5 +92,13 @@ Create a software that shall allow the user to organize, track, and manage progr
 
 <img width="773" height="687" alt="image" src="https://github.com/user-attachments/assets/23b6b257-d21b-441f-9bc2-30de4d7853d1" />
 
-**Class Model**
+**Domain Model**
 <img width="1187" height="785" alt="image" src="https://github.com/user-attachments/assets/b202ad68-2cea-40be-b4c5-77c4a07933d7" />
+
+**Activity Diagrams**
+
+* UC1: Track Hobby Projects
+
+<img width="217" height="845" alt="image" src="https://github.com/user-attachments/assets/8d5ec531-df8d-4ca8-90e5-978d7a50cf75" />
+
+
