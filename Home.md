@@ -93,6 +93,7 @@ Create a software that shall allow the user to organize, track, and manage progr
 <img width="773" height="687" alt="image" src="https://github.com/user-attachments/assets/23b6b257-d21b-441f-9bc2-30de4d7853d1" />
 
 **Domain Model**
+
 <img width="545" height="432" alt="image" src="https://github.com/user-attachments/assets/57b20d25-0497-4103-bc9d-edf7f9dda18c" />
 
 **Activity Diagrams**
