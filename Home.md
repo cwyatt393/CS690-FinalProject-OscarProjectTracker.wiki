@@ -101,4 +101,18 @@ Create a software that shall allow the user to organize, track, and manage progr
 
 <img width="217" height="845" alt="image" src="https://github.com/user-attachments/assets/8d5ec531-df8d-4ca8-90e5-978d7a50cf75" />
 
+* UC2: Record Progress
+<img width="165" height="882" alt="image" src="https://github.com/user-attachments/assets/9e7ac065-822c-4ee5-92fa-090bc2664fe9" />
+
+* UC3: Organize External Resources
+
+
+
+* UC4: View projects in a single dashboard
+
+
+
+* UC5: Set Reminders of goals for hobbies and projects
+
+
 
