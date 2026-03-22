@@ -118,6 +118,6 @@ Create a software that shall allow the user to organize, track, and manage progr
 
 **Architecture**
 
-["Architecture"](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/wiki/Architecture)
+[Architecture](https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker/wiki/Architecture)
 
 
