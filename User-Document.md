@@ -21,6 +21,7 @@ Type the number of the option you want to use.
 *FR 1.1 — CREATE A NEW HOBBY CATEGORY*
 
 This feature allows you to add a new hobby such as painting, guitar, woodworking, etc.
+
 How to Add a Hobby:
 1.	Choose “1. Add Hobby” from the main menu by typing “1” and hitting ENTER, as shown below.
 <img width="365" height="196" alt="image" src="https://github.com/user-attachments/assets/9bf743a9-9f67-487c-a56a-d67070e96533" />
@@ -28,9 +29,9 @@ How to Add a Hobby:
  
 2.	Type the name of your hobby and hit ENTER.
 
-Example:
+> Example:
 
-<img width="403" height="26" alt="image" src="https://github.com/user-attachments/assets/4e789590-3980-4189-a7e5-927c8f899566" />
+> <img width="403" height="26" alt="image" src="https://github.com/user-attachments/assets/4e789590-3980-4189-a7e5-927c8f899566" />
 
  
 3.	The hobby will be added to your list and will display:
@@ -53,18 +54,18 @@ Woodworking → “Build small shelf”
 <img width="359" height="198" alt="image" src="https://github.com/user-attachments/assets/0559876f-b948-4eeb-940a-d5a2604b72d5" />
 
  
-A new project menu will then be displayed.
+> A new project menu will then be displayed.
 
-<img width="256" height="83" alt="image" src="https://github.com/user-attachments/assets/0409eb52-606a-423b-85e0-0c4b172019f4" />
+> <img width="256" height="83" alt="image" src="https://github.com/user-attachments/assets/0409eb52-606a-423b-85e0-0c4b172019f4" />
  
 2.	Select the hobby you want to manage.  
-Example: 
-Select “1. Learn to Program” by typing “1” and pressing ENTER, as shown below.
+> Example: 
+> Select “1. Learn to Program” by typing “1” and pressing ENTER, as shown below.
 
  
-A new Manage Project menu will be displayed as shown below.
+> A new Manage Project menu will be displayed as shown below.
 
-<img width="459" height="140" alt="image" src="https://github.com/user-attachments/assets/7e0821e6-050c-41cd-990e-3fbfd61fdcd4" />
+> <img width="459" height="140" alt="image" src="https://github.com/user-attachments/assets/7e0821e6-050c-41cd-990e-3fbfd61fdcd4" />
 
  
 3.	Choose one of the following menu options:
@@ -80,7 +81,7 @@ Project added!
 *Editing a Project:*
 1.	Choose “2. Edit Project” by typing “2” and pressing ENTER and a menu of projects will be displayed as shown:
 
-<img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/c5d2e7cf-9e6a-4f05-9d13-70fae4f969c2" />
+> <img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/c5d2e7cf-9e6a-4f05-9d13-70fae4f969c2" />
 
  
 2.	Select the project you want to rename by entering only the number and pressing ENTER.
@@ -90,7 +91,7 @@ Project updated!
 *Deleting a Project:*
 1.	Choose “3. Delete Project” by typing “3” and pressing ENTER and a menu of projects will be displayed as shown:
 
-<img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/aecc2c25-ea06-43ff-b386-6dbad291bb6a" />
+> <img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/aecc2c25-ea06-43ff-b386-6dbad291bb6a" />
  
 2.	Select the project you want to delete by typing the menu number and pressing ENTER.
 3.	The project will be deleted and will display:
@@ -103,19 +104,19 @@ Progress notes let you record updates, thoughts, or steps completed for a projec
 *How to Add Progress Notes:*
 1.	Choose “3. Add Progress Notes” from the main menu by typing “3” and pressing ENTER as shown below.
 
-<img width="365" height="200" alt="image" src="https://github.com/user-attachments/assets/2ac0c266-0b9e-4eb1-bbf0-a1bfbf238e60" />
+> <img width="365" height="200" alt="image" src="https://github.com/user-attachments/assets/2ac0c266-0b9e-4eb1-bbf0-a1bfbf238e60" />
  
-A Hobby menu will then be displayed.
+> A Hobby menu will then be displayed.
 
 2.	Select the hobby containing the project to add progress notes by typing the menu number only and pressing ENTER as shown below.
 
-<img width="231" height="85" alt="image" src="https://github.com/user-attachments/assets/b686752e-1fee-4088-87b8-22b41a4fa1ba" />
+> <img width="231" height="85" alt="image" src="https://github.com/user-attachments/assets/b686752e-1fee-4088-87b8-22b41a4fa1ba" />
  
-A Project menu will then be displayed.
+> A Project menu will then be displayed.
 
 3.	Select the project by typing the menu number only and pressing ENTER as shown below.
 
-<img width="239" height="81" alt="image" src="https://github.com/user-attachments/assets/77021ff7-f7b5-467b-9c7f-14bfdb72d11f" />
+> <img width="239" height="81" alt="image" src="https://github.com/user-attachments/assets/77021ff7-f7b5-467b-9c7f-14bfdb72d11f" />
  
 4.	Enter your progress note and press ENTER and the progress note will be added and will display: 
 Progress note added!
