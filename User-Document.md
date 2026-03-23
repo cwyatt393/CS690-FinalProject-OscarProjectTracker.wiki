@@ -1,0 +1,114 @@
+**HOBBY TRACKER — USER DOCUMENTATION**
+
+This guide explains how to use all features in the initial version, including creating hobbies, add / managing projects, and adding progress notes.
+This documentation covers the following implemented functional requirements:
+FR 1.1: Create a new hobby category
+FR 1.2: Create, edit, and delete projects within a hobby
+FR 2.1: Add progress notes to projects
+
+*GETTING STARTED*
+
+When you run the application, you will see the main menu:
+ 
+Type the number of the option you want to use.
+
+*FR 1.1 — CREATE A NEW HOBBY CATEGORY*
+
+This feature allows you to add a new hobby such as painting, guitar, woodworking, etc.
+How to Add a Hobby:
+1.	Choose “1. Add Hobby” from the main menu by typing “1” and hitting ENTER, as shown below.
+ 
+2.	Type the name of your hobby and hit ENTER.
+Example:
+ 
+3.	The hobby will be added to your list and will display:
+Hobby added!
+
+*FR 1.2 — CREATE, EDIT, AND DELETE PROJECTS WITHIN A HOBBY*
+
+Projects represent specific tasks or activities inside a hobby.
+Examples:
+Painting → “Paint figurine”
+Guitar → “Practice chords”
+Woodworking → “Build small shelf”
+
+*How to Add / Manage Projects:*
+1.	Choose “2. Add / Manage Projects” from the main menu by typing “2” and pressing ENTER as shown below.
+ 
+A new project menu will then be displayed.
+ 
+2.	Select the hobby you want to manage.  
+Example: 
+Select “1. Learn to Program” by typing “1” and pressing ENTER, as shown below.
+ 
+A new Manage Project menu will be displayed as shown below.
+ 
+Choose one of the following menu options:
+1.	Add Project
+2.	Edit Project
+3.	Delete Project
+
+*Adding a Project:*
+1.	Choose “1. Add Project” by typing “1” and pressing ENTER.
+2.	Enter the project name and press ENTER.
+3.	The project will be added under the selected hobby and will display:
+Project added!
+
+*Editing a Project:*
+1.	Choose “2. Edit Project” by typing “2” and pressing ENTER and a menu of projects will be displayed as shown: 
+ 
+2.	Select the project you want to rename by entering only the number and pressing ENTER.
+3.	Enter the new name and press ENTER.  The new name will be stored and will display:
+Project updated!
+
+*Deleting a Project:*
+1.	Choose “3. Delete Project” by typing “3” and pressing ENTER and a menu of projects will be displayed as shown:
+ 
+2.	Select the project you want to delete by typing the menu number and pressing ENTER.
+3.	The project will be deleted and will display:
+Project deleted!
+
+*FR 2.1 — ADD PROGRESS NOTES TO PROJECTS*
+
+Progress notes let you record updates, thoughts, or steps completed for a project.
+
+*How to Add Progress Notes:*
+1.	Choose “3. Add Progress Notes” from the main menu by typing “3” and pressing ENTER as shown below.
+ 
+A Hobby menu will then be displayed.
+2.	Select the hobby containing the project to add progress notes by typing the menu number only and pressing ENTER as shown below.
+ 
+A Project menu will then be displayed.
+3.	Select the project by typing the menu number only and pressing ENTER as shown below.
+ 
+4.	Enter your progress note and press ENTER and the progress note will be added and will display: 
+Progress note added!
+
+You can add as many notes as you want.
+
+VIEWING ALL HOBBIES, PROJECTS, AND NOTES
+
+To see everything, added:
+1.	Choose “4. View All Hobbies & Projects” from the main menu by typing “4” and pressing ENTER.
+
+The system will display:
+•	Each hobby
+•	Each project under that hobby
+•	All progress notes for each project
+For example:
+ 
+
+*SUMMARY OF VERSION 1 FEATURES*
+
+In Version 1, you can:
+
+* Create hobby categories
+
+* Create, edit, and delete projects inside each hobby
+
+* Add progress notes to any project
+
+* View all hobbies, projects, and notes in one place
+
+These features make the application functional and meaningful even after just iteration 1.
+ 
