@@ -37,8 +37,11 @@ Hobby added!
 
 Projects represent specific tasks or activities inside a hobby.
 Examples:
+
 Painting → “Paint figurine”
+
 Guitar → “Practice chords”
+
 Woodworking → “Build small shelf”
 
 *How to Add / Manage Projects:*
@@ -57,11 +60,13 @@ Select “1. Learn to Program” by typing “1” and pressing ENTER, as shown 
 
  
 A new Manage Project menu will be displayed as shown below.
+
+<img width="459" height="140" alt="image" src="https://github.com/user-attachments/assets/7e0821e6-050c-41cd-990e-3fbfd61fdcd4" />
+
  
-Choose one of the following menu options:
-1.	Add Project
-2.	Edit Project
-3.	Delete Project
+3.	Choose one of the following menu options:
+
+<img width="459" height="140" alt="image" src="https://github.com/user-attachments/assets/7e0821e6-050c-41cd-990e-3fbfd61fdcd4" />
 
 *Adding a Project:*
 1.	Choose “1. Add Project” by typing “1” and pressing ENTER.
@@ -70,7 +75,10 @@ Choose one of the following menu options:
 Project added!
 
 *Editing a Project:*
-1.	Choose “2. Edit Project” by typing “2” and pressing ENTER and a menu of projects will be displayed as shown: 
+1.	Choose “2. Edit Project” by typing “2” and pressing ENTER and a menu of projects will be displayed as shown:
+
+<img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/c5d2e7cf-9e6a-4f05-9d13-70fae4f969c2" />
+
  
 2.	Select the project you want to rename by entering only the number and pressing ENTER.
 3.	Enter the new name and press ENTER.  The new name will be stored and will display:
@@ -78,6 +86,8 @@ Project updated!
 
 *Deleting a Project:*
 1.	Choose “3. Delete Project” by typing “3” and pressing ENTER and a menu of projects will be displayed as shown:
+
+<img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/aecc2c25-ea06-43ff-b386-6dbad291bb6a" />
  
 2.	Select the project you want to delete by typing the menu number and pressing ENTER.
 3.	The project will be deleted and will display:
@@ -89,12 +99,20 @@ Progress notes let you record updates, thoughts, or steps completed for a projec
 
 *How to Add Progress Notes:*
 1.	Choose “3. Add Progress Notes” from the main menu by typing “3” and pressing ENTER as shown below.
+
+<img width="365" height="200" alt="image" src="https://github.com/user-attachments/assets/2ac0c266-0b9e-4eb1-bbf0-a1bfbf238e60" />
  
 A Hobby menu will then be displayed.
+
 2.	Select the hobby containing the project to add progress notes by typing the menu number only and pressing ENTER as shown below.
+
+<img width="231" height="85" alt="image" src="https://github.com/user-attachments/assets/b686752e-1fee-4088-87b8-22b41a4fa1ba" />
  
 A Project menu will then be displayed.
+
 3.	Select the project by typing the menu number only and pressing ENTER as shown below.
+
+<img width="239" height="81" alt="image" src="https://github.com/user-attachments/assets/77021ff7-f7b5-467b-9c7f-14bfdb72d11f" />
  
 4.	Enter your progress note and press ENTER and the progress note will be added and will display: 
 Progress note added!
@@ -111,6 +129,8 @@ The system will display:
 •	Each project under that hobby
 •	All progress notes for each project
 For example:
+
+<img width="345" height="141" alt="image" src="https://github.com/user-attachments/assets/a675a7f1-c288-4587-b81d-c4346b184b30" />
  
 
 *SUMMARY OF VERSION 1 FEATURES*
