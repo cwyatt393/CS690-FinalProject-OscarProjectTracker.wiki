@@ -2,8 +2,11 @@
 
 This guide explains how to use all features in the initial version, including creating hobbies, add / managing projects, and adding progress notes.
 This documentation covers the following implemented functional requirements:
+
 FR 1.1: Create a new hobby category
+
 FR 1.2: Create, edit, and delete projects within a hobby
+
 FR 2.1: Add progress notes to projects
 
 *GETTING STARTED*
