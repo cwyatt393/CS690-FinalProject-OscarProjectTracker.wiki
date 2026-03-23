@@ -1,4 +1,4 @@
-**HOBBY TRACKER — USER DOCUMENTATION**
+**Oscar's Project TRACKER — USER DOCUMENTATION**
 
 This guide explains how to use all features in the initial version, including creating hobbies, add / managing projects, and adding progress notes.
 This documentation covers the following implemented functional requirements:
@@ -9,6 +9,9 @@ FR 2.1: Add progress notes to projects
 *GETTING STARTED*
 
 When you run the application, you will see the main menu:
+
+<img width="359" height="203" alt="image" src="https://github.com/user-attachments/assets/89817b49-f73e-4cac-b406-a6e1cad3b559" />
+
  
 Type the number of the option you want to use.
 
@@ -17,9 +20,15 @@ Type the number of the option you want to use.
 This feature allows you to add a new hobby such as painting, guitar, woodworking, etc.
 How to Add a Hobby:
 1.	Choose “1. Add Hobby” from the main menu by typing “1” and hitting ENTER, as shown below.
+<img width="365" height="196" alt="image" src="https://github.com/user-attachments/assets/9bf743a9-9f67-487c-a56a-d67070e96533" />
+
  
 2.	Type the name of your hobby and hit ENTER.
+
 Example:
+
+<img width="403" height="26" alt="image" src="https://github.com/user-attachments/assets/4e789590-3980-4189-a7e5-927c8f899566" />
+
  
 3.	The hobby will be added to your list and will display:
 Hobby added!
@@ -34,12 +43,18 @@ Woodworking → “Build small shelf”
 
 *How to Add / Manage Projects:*
 1.	Choose “2. Add / Manage Projects” from the main menu by typing “2” and pressing ENTER as shown below.
+
+<img width="359" height="198" alt="image" src="https://github.com/user-attachments/assets/0559876f-b948-4eeb-940a-d5a2604b72d5" />
+
  
 A new project menu will then be displayed.
+
+<img width="256" height="83" alt="image" src="https://github.com/user-attachments/assets/0409eb52-606a-423b-85e0-0c4b172019f4" />
  
 2.	Select the hobby you want to manage.  
 Example: 
 Select “1. Learn to Program” by typing “1” and pressing ENTER, as shown below.
+
  
 A new Manage Project menu will be displayed as shown below.
  
