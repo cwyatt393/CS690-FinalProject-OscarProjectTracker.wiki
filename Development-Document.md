@@ -2,11 +2,52 @@
 
 This document describes the technical details of Oscar’s Hobby Tracker application, including the project structure, technologies used, how to build and run the application, and an overview of the implemented features for the initial implementation.
 
-*1. Project Overview*
+**Clone the Repository in your local**
+* Run the following command to clone into your local
+
+> git clone https://github.com/cwyatt393/
+
+
+**Testing**
+* cd into solution folder 
+> cd OscarProjectTracker
+
+* run the test command
+> dotnet test
+
+**8. Running**
+* cd into solution folder 
+> cd OscarProjectTracker
+
+* cd into project folder 
+> cd OscarProjectTracker
+
+* run program
+> dotnet run
+
+**Development**
+
+> Repository is protected so you cannot commit directly to main branch
+> * Create temporary branch
+> * Do your changes
+> * Test locally and verify tests pass
+> * Commit / Push your branch
+> * Create a pull request
+
+**Making a Release**
+
+Inside the solution directory
+> * dotnet publish
+> * copy / paste stops.txt file to the publish folder noted in the output of the command
+> * zip -r OscarProjectTracker.zip * to create the zip file of the executables
+
+Create a new release in GitHub with the appropriate version number and notes.
+
+**Project Overview**
 
 Oscar’s Hobby Tracker is a console based .NET application designed to help Oscar organize his hobbies, manage his projects within each hobby, and record progress notes. This initial version implements the core functionality required for the software to be functional and meaningful for the end user.
 
-*2. Technologies Used*
+**Technologies Used**
 
 * Framework: .NET SDK V10
 
@@ -14,7 +55,7 @@ Oscar’s Hobby Tracker is a console based .NET application designed to help Osc
 
 * Interface: Console Application
 
-*3. Project Structure*
+**Project Structure**
 
 OscarProjectTracker:
 
@@ -62,7 +103,7 @@ All three files share the same namespace:
 
 namespace OscarProjectTracker; 
 
-*4. Functional Requirements Implemented*
+**Functional Requirements Implemented**
 
 FR 1.1: Create a New Hobby Category
 
@@ -84,13 +125,13 @@ Users can record progress notes for any project.
 
 These features ensure the application is functional and meaningful even if development stops after iteration 1.
 
-*5. Data Handling*
+**Data Handling**
 
 * All data (hobbies, projects, progress notes) is stored in memory using lists.
 
 * Data is not saved between sessions in this initial version.
 
-*6. Error Handling*
+**Error Handling**
 
 Basic validation is included:
 
@@ -101,38 +142,3 @@ Basic validation is included:
 * Preventing progress notes when no projects exist
 
 * Ensuring numeric input where required
-
-*7. Testing*
-* cd into solution folder 
-> cd OscarProjectTracker
-
-* run the test command
-> dotnet test
-
-*8. Running*
-* cd into solution folder 
-> cd OscarProjectTracker
-
-* cd into project folder 
-> cd OscarProjectTracker
-
-* run program
-> dotnet run
-
-*9. Development*
-
-> Repository is protected so you cannot commit directly to main branch
-> * Create temporary branch
-> * Do your changes
-> * Test locally and verify tests pass
-> * Commit / Push your branch
-> * Create a pull request
-
-*10. Making a Release*
-
-Inside the solution directory
-> * dotnet publish
-> * copy / paste stops.txt file to the publish folder noted in the output of the command
-> * zip -r OscarProjectTracker.zip * to create the zip file of the executables
-
-Create a new release in GitHub with the appropriate version number and notes.
