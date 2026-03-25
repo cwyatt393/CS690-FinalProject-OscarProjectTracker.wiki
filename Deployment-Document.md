@@ -1,8 +1,8 @@
-Deployment Document — Oscar’s Hobby Tracker
+**Deployment Document — Oscar’s Hobby Tracker**
 
 This document explains how to download, run, and use the Hobby Tracker application on your computer. The steps below apply to the Version 1.0.0 release of the project.
 
-1. System Requirements
+**System Requirements**
 
 To run the application, you need:
 
@@ -12,7 +12,7 @@ To run the application, you need:
 
 * Interface: Basic terminal or command line access
 
-2. How to Download the Application
+**How to Download the Application**
 
 Follow these steps to download the released version of the software:
 
@@ -80,7 +80,7 @@ The application will launch and display the main menu:
 
 You can now use the program normally.
 
-4. How to Use the Application
+**How to Use the Application**
 
 Once running, you can:
 
@@ -94,11 +94,11 @@ Once running, you can:
 
 For detailed instructions, see the User Documentation page.
 
-5. Troubleshooting
+**Troubleshooting**
 
 “dotnet: command not found”
 
-The correct version of .NET 10.0 is not installed or not added to your PATH.
+The correct version of .NET SDK V10.0 is not installed or not added to your PATH.
 
 Download and install the correct version from:
 
@@ -112,7 +112,7 @@ The program closes immediately
 
 Run it from a terminal instead of double clicking files.
 
-6. Version Information
+**Version Information**
 
 * Application: Oscar’s Hobby Tracker
 
