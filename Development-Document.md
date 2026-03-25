@@ -8,7 +8,7 @@ Oscar’s Hobby Tracker is a console based .NET application designed to help Osc
 
 2. Technologies Used
 
-* Framework: .NET 10
+* Framework: .NET SDK V10
 
 * Language: C#
 
