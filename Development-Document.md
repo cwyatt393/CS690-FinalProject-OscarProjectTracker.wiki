@@ -5,7 +5,7 @@ This document describes the technical details of Oscar’s Hobby Tracker applica
 **Clone the Repository in your local**
 * Run the following command to clone into your local
 
-> git clone https://github.com/cwyatt393/
+> git clone https://github.com/cwyatt393/CS690-FinalProject-OscarProjectTracker
 
 
 **Testing**
