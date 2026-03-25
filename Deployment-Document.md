@@ -8,7 +8,7 @@ To run the application, you need:
 
 * OS: Windows
 
-* Framework: .NET 10
+* Framework: .NET SDK V10
 
 * Interface: Basic terminal or command line access
 
