@@ -127,3 +127,12 @@ Basic validation is included:
 > * Test locally and verify tests pass
 > * Commit / Push your branch
 > * Create a pull request
+
+*10. Making a Release*
+
+Inside the solution directory
+> * dotnet publish
+> * copy / paste stops.txt file to the publish folder noted in the output of the command
+> * zip -r OscarProjectTracker.zip * to create the zip file of the executables
+
+Create a new release in GitHub with the appropriate version number and notes.
