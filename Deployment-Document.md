@@ -66,17 +66,23 @@ Use the terminal to start the program by typing “dotnet OscarProjectTracker.dl
 
 The application will launch and display the main menu:
 
-=== Hobby Tracker === 
+=== Hobby Tracker ===
 
-1. Add Hobby 
+1. Add Hobby
 
-2. Add/Manage Projects 
+2. Manage Projects
 
-3. Add Progress Notes 
+3. Add Progress Notes
 
-4. View All Hobbies & Projects 
+4. View All Hobbies & Projects
 
-5. Exit 
+5. Add Resource to Project
+
+6. View Dashboard
+
+7. Set Reminder
+
+8. Exit
 
 You can now use the program normally.
 
@@ -91,6 +97,20 @@ Once running, you can:
 * Add progress notes
 
 * View all hobbies, projects, and notes
+
+### Additional Features in Version 2.0.0
+
+* View the most recent progress update for each project  
+
+* Attach or link external resources (websites, files, guides) to a project  
+
+* View a dashboard listing all active projects across all hobbies  
+
+* Set reminders for specific projects  
+
+* Receive reminder notifications the next time the application starts  
+
+* All data is automatically saved to a file named `data.json` and reloaded on startup  
 
 For detailed instructions, see the User Documentation page.
 
@@ -114,16 +134,30 @@ Run it from a terminal instead of double clicking files.
 
 **Version Information**
 
-* Application: Oscar’s Hobby Tracker
+* Application: Oscar’s Hobby Tracker  
 
-* Version: v1.0.0
+* Version: v2.0.0  
 
-* Release Type: First functional iteration
+* Release Type: Second functional iteration  
 
-* Functional Requirement Features Included:
+**Functional Requirement Features Included (New in v2.0.0):**
 
-* FR 1.1: Create a new hobby category
+* FR 2.2: Display most recent progress update  
 
-* FR 1.2: Create, edit, and delete projects within a hobby
+* FR 3.1: Attach external resources to projects  
 
-* FR 2.1: Add progress notes to projects
+* FR 4.1: Provide a dashboard listing all active projects  
+
+* FR 5.1: Set reminders for hobbies and projects  
+
+* Automatic JSON save/load persistence  
+
+* Modular architecture (Resource, Reminder, Dashboard, DataStore classes)
+
+**Functional Requirement Features Included (from v1.0.0):**
+
+* FR 1.1: Create a new hobby category  
+
+* FR 1.2: Create, edit, and delete projects within a hobby  
+
+* FR 2.1: Add progress notes to projects  
