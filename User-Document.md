@@ -1,4 +1,4 @@
-**Oscar's Project TRACKER — USER DOCUMENTATION**
+## **Oscar's Project TRACKER — USER DOCUMENTATION**
 
 This guide explains how to use all features in the initial version, including creating hobbies, add / managing projects, and adding progress notes.
 This documentation covers the following implemented functional requirements:
@@ -9,6 +9,8 @@ FR 1.2: Create, edit, and delete projects within a hobby
 
 FR 2.1: Add progress notes to projects
 
+---
+
 *GETTING STARTED*
 
 When you run the application, you will see the main menu:
@@ -17,6 +19,8 @@ When you run the application, you will see the main menu:
 
  
 Type the number of the option you want to use.
+
+---
 
 *FR 1.1 — CREATE A NEW HOBBY CATEGORY*
 
@@ -36,6 +40,8 @@ How to Add a Hobby:
  
 3.	The hobby will be added to your list and will display:
 Hobby added!
+
+---
 
 *FR 1.2 — CREATE, EDIT, AND DELETE PROJECTS WITHIN A HOBBY*
 
@@ -97,6 +103,8 @@ Project updated!
 3.	The project will be deleted and will display:
 Project deleted!
 
+---
+
 *FR 2.1 — ADD PROGRESS NOTES TO PROJECTS*
 
 Progress notes let you record updates, thoughts, or steps completed for a project.
@@ -123,6 +131,22 @@ Progress note added!
 
 You can add as many notes as you want.
 
+---
+
+## **FR 2.2 — View Most Recent Progress Update**
+
+The system automatically tracks the most recent progress note for every project.
+
+### How It Works:
+
+- Every time you add a progress note, the project’s **Last Updated** timestamp is refreshed.
+
+- When viewing all hobbies and projects, the system displays the timestamp next to the progress note.
+
+This helps you quickly remember where you left off without scrolling through older notes. 
+
+---
+
 VIEWING ALL HOBBIES, PROJECTS, AND NOTES
 
 To see everything, added:
@@ -135,7 +159,29 @@ The system will display:
 For example:
 
 <img width="345" height="141" alt="image" src="https://github.com/user-attachments/assets/a675a7f1-c288-4587-b81d-c4346b184b30" />
- 
+
+---
+
+## **FR 3.1 — Add External Resources to a Project**
+
+You can attach helpful links, files, or references to any project.  
+Examples include:
+
+- YouTube tutorials  
+- PDF guides  
+- Websites  
+- File paths  
+
+### How to Add a Resource:
+
+1. Choose **“5. Add Resource to Project”** from the main menu.
+2. Select the hobby.
+3. Select the project.
+4. Enter a **resource label** (a short name like “Color Mixing Guide”).
+5. Enter the **URL or file path**.
+
+The resource will be saved under the project and displayed when viewing all hobbies and projects.
+
 
 *SUMMARY OF VERSION 1 FEATURES*
 
