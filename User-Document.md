@@ -340,9 +340,46 @@ The system will display:
 ---
 
 FR 5.1: Set reminders for hobbies and projects
+=== Hobby Tracker ===<br>
+1 Add Hobby<br>
+2 Manage Projects<br>
+3 Add Progress Notes<br>
+4 View All Hobbies & Projects<br>
+5 Add Resource to Project<br>
+6 View Dashboard<br>
+7 Set Reminder<br>
+8 Exit<br>
+Choose an option: 7
 
+A Hobby menu will then be displayed.
 
+### 2.	Select the hobby containing the project to add reminder by typing the menu number only and pressing ENTER as shown below.
 
+Select a hobby:<br>
+1 Learn to Program<br>
+Enter number: 1
+ 
+A Project menu will then be displayed.
+
+### 3.	Select the project by typing the menu number only and pressing ENTER as shown below.
+
+Select a project:<br>
+1 Learn C#<br>
+Enter number: 1
+ 
+### 4.	Enter your reminder and press ENTER
+for example:
+
+Enter reminder message: Watch Tutorial
+
+### 5.	Enter your reminder due date and press ENTER
+for example:
+Enter due date (YYYY-MM-DD): 2026-12-01
+
+The progress note will be added and will display: 
+Reminder set!
+
+You can add as many reminders as you want.
 
 
 **Version Information**
@@ -357,13 +394,13 @@ FR 5.1: Set reminders for hobbies and projects
 
 In Version 2, you can now also:
 
-Display most recent progress update  
+* Display most recent progress update  
 
-Attach external resources to projects  
+* Attach external resources to projects  
 
-View a dashboard listing all active projects  
+* View a dashboard listing all active projects  
 
-Set reminders for hobbies and projects  
+* Set reminders for hobbies and projects  
 
 All information is stored  
 
