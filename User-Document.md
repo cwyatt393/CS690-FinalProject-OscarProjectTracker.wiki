@@ -246,6 +246,7 @@ To see everything, added:
 For example:
 
 The system will display:
+
 Hobby: Learn to Program<br>
   Project: Learn C#<br>
     Most Recent: Watched a 30 minute beginners tutorial<br>
