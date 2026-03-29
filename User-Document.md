@@ -243,6 +243,17 @@ This helps you quickly remember where you left off without scrolling through eve
 To see everything, added:
 ### 1.	Choose “4. View All Hobbies & Projects” from the main menu by typing “4” and pressing ENTER.
 
+=== Hobby Tracker ===<br>
+1 Add Hobby<br>
+2 Manage Projects<br>
+3 Add Progress Notes<br>
+4 View All Hobbies & Projects<br>
+5 Add Resource to Project<br>
+6 View Dashboard<br>
+7 Set Reminder<br>
+8 Exit<br>
+Choose an option: 4
+
 For example:
 
 The system will display:
@@ -302,6 +313,36 @@ Enter resource label: Beginner C# tutorial
 Enter URL or file path: https://www.youtube.com/watch?v=gfkTfcpWqAY
 
 The resource will be saved under the project and displayed when viewing all hobbies and projects.
+
+---
+
+## FR 4.1: Provide a dashboard listing all active projects
+
+To see all projects:
+### 1.	Choose “6. View Dashboard” from the main menu by typing “6” and pressing ENTER.
+=== Hobby Tracker ===<br>
+1 Add Hobby<br>
+2 Manage Projects<br>
+3 Add Progress Notes<br>
+4 View All Hobbies & Projects<br>
+5 Add Resource to Project<br>
+6 View Dashboard<br>
+7 Set Reminder<br>
+8 Exit<br>
+Choose an option: 6
+
+For example:
+
+The system will display:
+
+=== PROJECT DASHBOARD ===<br>
+[Lear to Program] Learn C# (Updated: 03/29/2026 15:31:07)
+---
+
+FR 5.1: Set reminders for hobbies and projects
+
+
+
 
 
 **Version Information**
