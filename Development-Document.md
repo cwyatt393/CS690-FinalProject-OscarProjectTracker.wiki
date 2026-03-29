@@ -65,6 +65,14 @@ OscarProjectTracker:
 
 > Project.cs 
 
+> Resource.cs
+
+> Dashboard.cs
+
+> Reminder.cs
+
+> Datastore.cs
+
 Program.cs
 
 Contains:
@@ -99,6 +107,52 @@ Contains the Project class:
 
 * Represents a single project within a hobby
 
+* Tracks the most recent update timestamp (FR‑2.2)
+
+* Holds a list of Resource objects (FR‑3.1)
+
+* Stores a single Reminder object (FR‑5.1)
+
+Resource.cs (Added for FR‑3.1)
+
+Contains the Resource class:
+
+* Stores a resource label (i.e., “Tutorial”, “Reference Guide”)
+
+* Stores a URL or file path associated with the resource
+
+* Represents a single resource linked to a project
+
+Dashboard.cs (Added for FR‑4.1)
+
+Contains the Dashboard class:
+
+* Provides a method to display the project dashboard
+
+* Collects all projects from all hobbies
+
+* Sorts projects by Last Updated in descending order
+
+* Outputs a consolidated dashboard view to the console
+
+* Represents the system’s summary view of all tracked work
+
+Reminder.cs (Added for FR‑5.1)
+
+Contains the Reminder class:
+
+* Stores a due date for the reminder
+
+* Stores a reminder message
+
+* Provides a formatted string representation for display
+
+* Represents a single reminder associated with a project
+
+
+
+
+
 All three files share the same namespace:
 
 namespace OscarProjectTracker; 
@@ -124,6 +178,31 @@ FR 2.1: Add Progress Notes to Projects
 Users can record progress notes for any project.
 
 These features ensure the application is functional and meaningful even if development stops after iteration 1.
+
+FR-2.2: Display most recent progress update when viewing a project
+
+Users can view dashboard to see most recent progress notes
+
+FR-3.1: users can attach or link external resources to a project
+
+Users can now attach or link external resources for any project.
+
+(not implemented as of V2.0.0) FR-3.2: users can organize resources using folders or tags
+
+FR-4.1: provide a dashboard listing all active projects across all hobbies
+
+(not implemented as of V2.0.0) FR-4.2: allow sorting and filtering by hobby, last updated date, or priority
+
+FR-5.1: user can set reminders for specific projects or hobbies
+
+Users can set reminders of any project
+
+(not implemented as of V2.0.0) FR-5.2: notify user when a reminder is due
+
+
+
+
+
 
 **Data Handling**
 
