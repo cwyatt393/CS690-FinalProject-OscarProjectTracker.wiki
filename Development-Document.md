@@ -71,7 +71,7 @@ OscarProjectTracker:
 
 > Reminder.cs
 
-> Datastore.cs
+> DataStore.cs
 
 Program.cs
 
@@ -149,11 +149,21 @@ Contains the Reminder class:
 
 * Represents a single reminder associated with a project
 
+DataStore.cs (Added in V2.0.0)
 
+Contains the DataStore class:
 
+* Saves all hobby, project, resource, and reminder data to a local data.json file
 
+* Loads previously saved data when the application starts
 
-All three files share the same namespace:
+* Uses System.Text.Json for serialization and deserialization
+
+* Ensures the application state persists across sessions
+
+* Represents the system’s storage
+
+All files share the same namespace:
 
 namespace OscarProjectTracker; 
 
@@ -199,16 +209,13 @@ Users can set reminders of any project
 
 (not implemented as of V2.0.0) FR-5.2: notify user when a reminder is due
 
-
-
-
-
-
 **Data Handling**
 
-* All data (hobbies, projects, progress notes) is stored in memory using lists.
+* All data (hobbies, projects, progress notes, resources, reminders) is stored in memory during runtime.
 
-* Data is not saved between sessions in this initial version.
+* Data is now saved between sessions using the DataStore class.
+
+* When the application starts, previously saved data is automatically loaded from data.json if it exists.
 
 **Error Handling**
 
@@ -221,3 +228,9 @@ Basic validation is included:
 * Preventing progress notes when no projects exist
 
 * Ensuring numeric input where required
+
+* Validating empty input for hobby names, project names, and resource labels
+
+* Ensuring reminder dates are entered in a valid format
+
+
