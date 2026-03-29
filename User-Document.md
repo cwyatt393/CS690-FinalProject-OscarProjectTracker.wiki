@@ -9,22 +9,39 @@ FR 1.2: Create, edit, and delete projects within a hobby
 
 FR 2.1: Add progress notes to projects
 
+FR 2.2: Display most recent progress update  
+
+FR 3.1: Attach external resources to projects  
+
+FR 4.1: Provide a dashboard listing all active projects  
+
+FR 5.1: Set reminders for hobbies and projects  
+
 ---
 
 *GETTING STARTED*
 
 When you run the application, you will see the main menu:
 
-**=== Hobby Tracker ===**
-**1. Add Hobby**
-**2. Manage Projects**
-**3. Add Progress Notes**
-**4. View All Hobbies & Projects**
-**5. Add Resource to Project**
-**6. View Dashboard**
-**7. Set Reminder**
-**8. Exit**
-**Choose an option:**
+=== Hobby Tracker ===
+
+1. Add Hobby
+
+2. Manage Projects
+
+3. Add Progress Notes
+
+4. View All Hobbies & Projects
+
+5. Add Resource to Project
+
+6. View Dashboard
+
+7. Set Reminder
+
+8. Exit
+
+Choose an option:
  
 Type the number of the option you want to use.
 
@@ -37,35 +54,35 @@ This feature allows you to add a new hobby such as painting, guitar, woodworking
 How to Add a Hobby:
 1.	Choose “1. Add Hobby” from the main menu by typing “1” and hitting ENTER, as shown below.
 
-**=== Hobby Tracker ===**
+=== Hobby Tracker ===
 
-**1. Add Hobby**
+1. Add Hobby
 
-**2. Manage Projects**
+2. Manage Projects
 
-**3. Add Progress Notes**
+3. Add Progress Notes
 
-**4. View All Hobbies & Projects**
+4. View All Hobbies & Projects
 
-**5. Add Resource to Project**
+5. Add Resource to Project
 
-**6. View Dashboard**
+6. View Dashboard
 
-**7. Set Reminder**
+7. Set Reminder
 
-**8. Exit**
+8. Exit
 
-**Choose an option: 1**
+Choose an option: 1
 
  
 2.	Type the name of your hobby and hit ENTER.
 
 > Example:
 
-**Enter hobby name: Learn to program**
+Enter hobby name: Learn to program
  
 3.	The hobby will be added to your list and will display:
-**Hobby added!**
+Hobby added!
 
 ---
 
@@ -208,8 +225,29 @@ Examples include:
 
 The resource will be saved under the project and displayed when viewing all hobbies and projects.
 
+**Version Information**
 
-*SUMMARY OF VERSION 1 FEATURES*
+* Application: Oscar’s Hobby Tracker  
+
+* Version: v2.0.0  
+
+* Release Type: Second functional iteration  
+
+**SUMMARY OF VERSION 2 FEATURES (New in v2.0.0)**
+
+In Version 2, you can now also:
+
+Display most recent progress update  
+
+Attach external resources to projects  
+
+View a dashboard listing all active projects  
+
+Set reminders for hobbies and projects  
+
+All information is stored  
+
+**SUMMARY OF VERSION 1 FEATURES (V1.0.0)**
 
 In Version 1, you can:
 
