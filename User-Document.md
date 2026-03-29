@@ -320,6 +320,7 @@ The resource will be saved under the project and displayed when viewing all hobb
 
 To see all projects:
 ### 1.	Choose “6. View Dashboard” from the main menu by typing “6” and pressing ENTER.
+
 === Hobby Tracker ===<br>
 1 Add Hobby<br>
 2 Manage Projects<br>
@@ -333,13 +334,12 @@ Choose an option: 6
 
 For example:
 
-The system will display:
+=== Project Dashboard ===<br>
+[Bake] Learn C# (Updated: 03/29/2026 15:31:07)
 
-=== PROJECT DASHBOARD ===<br>
-[Lear to Program] Learn C# (Updated: 03/29/2026 15:31:07)
 ---
 
-FR 5.1: Set reminders for hobbies and projects
+## FR 5.1: Set reminders for hobbies and projects
 === Hobby Tracker ===<br>
 1 Add Hobby<br>
 2 Manage Projects<br>
