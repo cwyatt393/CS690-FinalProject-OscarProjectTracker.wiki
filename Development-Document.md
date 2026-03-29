@@ -233,4 +233,32 @@ Basic validation is included:
 
 * Ensuring reminder dates are entered in a valid format
 
+**Version Information**
 
+* Application: Oscar’s Hobby Tracker  
+
+* Version: v2.0.0  
+
+* Release Type: Second functional iteration  
+
+**Functional Requirement Features Included (New in v2.0.0):**
+
+* FR 2.2: Display most recent progress update  
+
+* FR 3.1: Attach external resources to projects  
+
+* FR 4.1: Provide a dashboard listing all active projects  
+
+* FR 5.1: Set reminders for hobbies and projects  
+
+* Automatic JSON save/load persistence  
+
+* Modular architecture (Resource, Reminder, Dashboard, DataStore classes)
+
+**Functional Requirement Features Included (from v1.0.0):**
+
+* FR 1.1: Create a new hobby category  
+
+* FR 1.2: Create, edit, and delete projects within a hobby  
+
+* FR 2.1: Add progress notes to projects  
