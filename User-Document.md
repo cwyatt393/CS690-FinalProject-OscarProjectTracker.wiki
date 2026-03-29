@@ -225,11 +225,11 @@ The system automatically tracks the most recent progress note for every project.
 
 ### 1.	Choose “6. View Dashboard” from the main menu by typing “6” and pressing ENTER.
 
-### How It Works:
+How It Works:
 
-- Every time you add a progress note, the project’s **Last Updated** timestamp is refreshed.
+Every time you add a progress note, the project’s **Last Updated** timestamp is refreshed.
 
-- When viewing the Dashboard, the system displays the timestamp next to the progress note and will display.
+When viewing the Dashboard, the system displays the timestamp next to the progress note and will display.
 
 === PROJECT DASHBOARD ===<br>
 [Learn to Program] Learn C# (Updated: 03/29/2026 15:09:57)
@@ -256,7 +256,7 @@ Hobby: Learn to Program<br>
 
 ---
 
-## **FR 3.1 — Add External Resources to a Project**
+## FR 3.1 — Add External Resources to a Project
 
 You can attach helpful links, files, or references to any project.  
 Examples include:
@@ -268,13 +268,41 @@ Examples include:
 
 ### How to Add a Resource:
 
-1. Choose **“5. Add Resource to Project”** from the main menu.
-2. Select the hobby.
-3. Select the project.
-4. Enter a **resource label** (a short name like “Color Mixing Guide”).
-5. Enter the **URL or file path**.
+### 1 Choose **“5. Add Resource to Project”** from the main menu by entering "5" as shown
+
+=== Hobby Tracker ===<br>
+1 Add Hobby<br>
+2 Manage Projects<br>
+3 Add Progress Notes<br>
+4 View All Hobbies & Projects<br>
+5 Add Resource to Project<br>
+6 View Dashboard<br>
+7 Set Reminder<br>
+8 Exit<br>
+Choose an option: 5
+
+### 2 Select the hobby.
+
+Select a hobby:<br>
+1 Learn to Program<br>
+Enter number: 1
+
+### 3 Select the project.
+
+Select a project:<br>
+1 Learn C#<br>
+Enter number: 1
+
+### 4 Enter a **resource label** (a short name like “Beginner C# Tutorial”).
+
+Enter resource label: Beginner C# tutorial
+
+### 5 Enter the **URL or file path**.
+
+Enter URL or file path: https://www.youtube.com/watch?v=gfkTfcpWqAY
 
 The resource will be saved under the project and displayed when viewing all hobbies and projects.
+
 
 **Version Information**
 
