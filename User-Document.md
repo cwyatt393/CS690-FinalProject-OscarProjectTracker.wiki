@@ -15,8 +15,16 @@ FR 2.1: Add progress notes to projects
 
 When you run the application, you will see the main menu:
 
-<img width="359" height="203" alt="image" src="https://github.com/user-attachments/assets/89817b49-f73e-4cac-b406-a6e1cad3b559" />
+=== Hobby Tracker ===
 
+1. Add Hobby
+2. Manage Projects
+3. Add Progress Notes
+4. View All Hobbies & Projects
+5. Add Resource to Project
+6. View Dashboard
+7. Set Reminder
+8. Exit
  
 Type the number of the option you want to use.
 
