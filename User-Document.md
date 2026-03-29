@@ -170,7 +170,7 @@ Choose an option: 3
  
 ### 2.	Select the project you want to delete by typing the menu number and pressing ENTER.
 Select a project:<br>
-1 Learn C sharp<br>
+1 Learn C#<br>
 Enter number: 1
 
 ### 3.	The project will be deleted and will display:
@@ -178,60 +178,80 @@ Project deleted!
 
 ---
 
-*FR 2.1 — ADD PROGRESS NOTES TO PROJECTS*
+## FR 2.1 — ADD PROGRESS NOTES TO PROJECTS
 
 Progress notes let you record updates, thoughts, or steps completed for a project.
 
-*How to Add Progress Notes:*
-1.	Choose “3. Add Progress Notes” from the main menu by typing “3” and pressing ENTER as shown below.
+### How to Add Progress Notes:
+### 1.	Choose “3. Add Progress Notes” from the main menu by typing “3” and pressing ENTER as shown below.
 
-<img width="365" height="200" alt="image" src="https://github.com/user-attachments/assets/2ac0c266-0b9e-4eb1-bbf0-a1bfbf238e60" />
+=== Hobby Tracker ===<br>
+1 Add Hobby<br>
+2 Manage Projects<br>
+3 Add Progress Notes<br>
+4 View All Hobbies & Projects<br>
+5 Add Resource to Project<br>
+6 View Dashboard<br>
+7 Set Reminder<br>
+8 Exit<br>
+Choose an option: 3
  
 A Hobby menu will then be displayed.
 
-2.	Select the hobby containing the project to add progress notes by typing the menu number only and pressing ENTER as shown below.
+### 2.	Select the hobby containing the project to add progress notes by typing the menu number only and pressing ENTER as shown below.
 
-<img width="231" height="85" alt="image" src="https://github.com/user-attachments/assets/b686752e-1fee-4088-87b8-22b41a4fa1ba" />
+Select a hobby:<br>
+1 Learn to Program<br>
+Enter number: 1
  
 A Project menu will then be displayed.
 
-3.	Select the project by typing the menu number only and pressing ENTER as shown below.
+### 3.	Select the project by typing the menu number only and pressing ENTER as shown below.
 
-<img width="239" height="81" alt="image" src="https://github.com/user-attachments/assets/77021ff7-f7b5-467b-9c7f-14bfdb72d11f" />
+Select a project:<br>
+1 Learn C#<br>
+Enter number: 1
  
-4.	Enter your progress note and press ENTER and the progress note will be added and will display: 
+### 4.	Enter your progress note and press ENTER and the progress note will be added and will display: 
 Progress note added!
 
 You can add as many notes as you want.
 
 ---
 
-## **FR 2.2 — View Most Recent Progress Update**
+## FR 2.2 — View Most Recent Progress Update
 
 The system automatically tracks the most recent progress note for every project.
+
+### 1.	Choose “6. View Dashboard” from the main menu by typing “6” and pressing ENTER.
 
 ### How It Works:
 
 - Every time you add a progress note, the project’s **Last Updated** timestamp is refreshed.
 
-- When viewing all hobbies and projects, the system displays the timestamp next to the progress note.
+- When viewing the Dashboard, the system displays the timestamp next to the progress note and will display.
 
-This helps you quickly remember where you left off without scrolling through older notes. 
+=== PROJECT DASHBOARD ===<br>
+[Learn to Program] Learn C# (Updated: 03/29/2026 15:09:57)
+
+This helps you quickly remember where you left off without scrolling through everything shown in the View display (menu option 4). 
 
 ---
 
-VIEWING ALL HOBBIES, PROJECTS, AND NOTES
+## VIEWING ALL HOBBIES, PROJECTS, AND NOTES
 
 To see everything, added:
-1.	Choose “4. View All Hobbies & Projects” from the main menu by typing “4” and pressing ENTER.
+### 1.	Choose “4. View All Hobbies & Projects” from the main menu by typing “4” and pressing ENTER.
 
-The system will display:
-•	Each hobby
-•	Each project under that hobby
-•	All progress notes for each project
 For example:
 
-<img width="345" height="141" alt="image" src="https://github.com/user-attachments/assets/a675a7f1-c288-4587-b81d-c4346b184b30" />
+The system will display:
+Hobby: Learn to Program<br>
+  Project: Learn C#<br>
+    Most Recent: Watched a 30 minute beginners tutorial<br>
+    Resources:<br>
+     - Tutorial: https://www.youtube.com/watch?v=gfkTfcpWqAY<br>
+    Reminder: Reminder due 03/27/2026: Don't forget to watch a tutorial<br>
 
 ---
 
