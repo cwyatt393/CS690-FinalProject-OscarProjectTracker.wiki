@@ -16,7 +16,6 @@ FR 2.1: Add progress notes to projects
 When you run the application, you will see the main menu:
 
 === Hobby Tracker ===
-
 1. Add Hobby
 2. Manage Projects
 3. Add Progress Notes
@@ -25,6 +24,7 @@ When you run the application, you will see the main menu:
 6. View Dashboard
 7. Set Reminder
 8. Exit
+Choose an option:
  
 Type the number of the option you want to use.
 
@@ -36,7 +36,16 @@ This feature allows you to add a new hobby such as painting, guitar, woodworking
 
 How to Add a Hobby:
 1.	Choose “1. Add Hobby” from the main menu by typing “1” and hitting ENTER, as shown below.
-<img width="365" height="196" alt="image" src="https://github.com/user-attachments/assets/9bf743a9-9f67-487c-a56a-d67070e96533" />
+=== Hobby Tracker ===
+1. Add Hobby
+2. Manage Projects
+3. Add Progress Notes
+4. View All Hobbies & Projects
+5. Add Resource to Project
+6. View Dashboard
+7. Set Reminder
+8. Exit
+Choose an option: 1
 
  
 2.	Type the name of your hobby and hit ENTER.
