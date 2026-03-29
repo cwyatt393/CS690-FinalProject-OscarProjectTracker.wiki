@@ -58,7 +58,7 @@ Choose an option: 1
  
 ### 2.	Type the name of your hobby and hit ENTER.
 
-### > Example:
+Example:
 
 Enter hobby name: Learn to program
  
@@ -69,14 +69,14 @@ Hobby added!
 
 ## FR 1.2 — CREATE, EDIT, AND DELETE PROJECTS WITHIN A HOBBY
 
-### Projects represent specific tasks or activities inside a hobby.
-### Examples:
+Projects represent specific tasks or activities inside a hobby.
+Examples:
 
-### Painting → “Paint figurine”
+Painting → “Paint figurine”
 
-### Guitar → “Practice chords”
+Guitar → “Practice chords”
 
-### Woodworking → “Build small shelf”
+Woodworking → “Build small shelf”
 
 ## How to Add / Manage Projects:
 ### 1.	Choose “2. Manage Projects” from the main menu by typing “2” and pressing ENTER as shown below.
@@ -92,56 +92,88 @@ Hobby added!
 8 Exit<br>
 Choose an option: 2
  
-### A new project menu will then be displayed.
+A new project menu will then be displayed.
 
 Select a hobby:<br>
-1. Learn to Program<br>
+1 Learn to Program<br>
 Enter number:
  
 ### 2.	Select the hobby you want to manage.  
-### Example: 
-### Select “1. Learn to Program” by typing “1” and pressing ENTER, as shown below.
+Example: 
+Select “1. Learn to Program” by typing “1” and pressing ENTER, as shown below.
 
- 
-### A new Manage Project menu will be displayed as shown below.
+Select a hobby:<br>
+1 Learn to Program<br>
+Enter number: 1
+
+A new Manage Project menu will be displayed as shown below.
 
 Managing projects for: Learn to Program<br>
-1 Add Project
-2 Edit Project
-3 Delete Project
-Choose an option:
+1 Add Project<br>
+2 Edit Project<br>
+3 Delete Project<br>
+Choose an option:<br>
  
-3.	Choose one of the following menu options:
+### 3.	Choose one of the following menu options:
 
-Managing projects for: Learn to Program
-1. Add Project
-2. Edit Project
-3. Delete Project
-Choose an option:
+Managing projects for: Learn to Program<br>
+1 Add Project<br>
+2 Edit Project<br>
+3 Delete Project<br>
+Choose an option:<br>
 
-*Adding a Project:*
-1.	Choose “1. Add Project” by typing “1” and pressing ENTER.
-2.	Enter the project name and press ENTER.
-3.	The project will be added under the selected hobby and will display:
+### Adding a Project:
+### 1.	Choose “1. Add Project” by typing “1” and pressing ENTER.
+
+Managing projects for: Learn to Program<br>
+1 Add Project<br>
+2 Edit Project<br>
+3 Delete Project<br>
+Choose an option: 1
+
+### 2.	Enter the project name and press ENTER.
+Enter project name: Learn C sharp
+
+### 3.	The project will be added under the selected hobby and will display:
 Project added!
 
-*Editing a Project:*
-1.	Choose “2. Edit Project” by typing “2” and pressing ENTER and a menu of projects will be displayed as shown:
+### Editing a Project:
+### 1. Choose “2. Edit Project” by typing “2” and pressing ENTER and a menu of projects will be displayed as shown:
 
-<img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/c5d2e7cf-9e6a-4f05-9d13-70fae4f969c2" />
-
+Managing projects for: Learn to Program<br>
+1 Add Project<br>
+2 Edit Project<br>
+3 Delete Project<br>
+Choose an option: 2
  
-2.	Select the project you want to rename by entering only the number and pressing ENTER.
-3.	Enter the new name and press ENTER.  The new name will be stored and will display:
+### 2. Select the project you want to rename by entering only the number and pressing ENTER.
+
+Select a project:<br>
+1 Learn C sharp<br>
+Enter number: 1
+
+### 3. Enter the new name and press ENTER.  
+
+Enter new project name: Learn C#
+
+### 4. The new name will be stored and will display:
 Project updated!
 
-*Deleting a Project:*
-1.	Choose “3. Delete Project” by typing “3” and pressing ENTER and a menu of projects will be displayed as shown:
+### Deleting a Project:
+### 1.	Choose “3. Delete Project” by typing “3” and pressing ENTER and a menu of projects will be displayed as shown:
 
-<img width="216" height="90" alt="image" src="https://github.com/user-attachments/assets/aecc2c25-ea06-43ff-b386-6dbad291bb6a" />
+Managing projects for: Learn to Program<br>
+1 Add Project<br>
+2 Edit Project<br>
+3 Delete Project<br>
+Choose an option: 3
  
-2.	Select the project you want to delete by typing the menu number and pressing ENTER.
-3.	The project will be deleted and will display:
+### 2.	Select the project you want to delete by typing the menu number and pressing ENTER.
+Select a project:<br>
+1 Learn C sharp<br>
+Enter number: 1
+
+### 3.	The project will be deleted and will display:
 Project deleted!
 
 ---
