@@ -75,8 +75,6 @@ OscarProjectTracker:
 
 > ReminderChecker.cs
 
-> DashboardSorter.cs
-
 Program.cs
 
 Contains:
@@ -167,6 +165,18 @@ Contains the DataStore class:
 
 * Represents the system’s storage
 
+ReminderChecker.cs (Added in V3.0.0)
+
+Contains:
+
+* The automatic reminder‑checking logic
+
+* A method that scans all hobbies and projects for due reminders
+
+* Console notifications when a reminder date has passed
+
+* Logic that runs each time the main menu is displayed
+
 All files share the same namespace:
 
 namespace OscarProjectTracker; 
@@ -201,17 +211,25 @@ FR-3.1: users can attach or link external resources to a project
 
 Users can now attach or link external resources for any project.
 
-(not implemented as of V2.0.0) FR-3.2: users can organize resources using folders or tags
+FR-3.2: users can organize resources using folders or tags
+
+Users can group resources using tags (such as “Basics”, “Tools”, or “Cakes”) to keep resources organized.
 
 FR-4.1: provide a dashboard listing all active projects across all hobbies
 
-(not implemented as of V2.0.0) FR-4.2: allow sorting and filtering by hobby, last updated date, or priority
+Users can view a dashboard showing all projects, their last updated time, and priority.
+
+FR-4.2: allow sorting and filtering by hobby, last updated date, or priority
+
+Users can sort the dashboard or filter it to show only the projects they want to focus on.
 
 FR-5.1: user can set reminders for specific projects or hobbies
 
 Users can set reminders of any project
 
-(not implemented as of V2.0.0) FR-5.2: notify user when a reminder is due
+FR-5.2: notify user when a reminder is due
+
+The system automatically checks for due reminders and displays a notification when one is due.
 
 **Data Handling**
 
@@ -241,9 +259,17 @@ Basic validation is included:
 
 * Application: Oscar’s Hobby Tracker  
 
-* Version: v2.0.0  
+* Version: v3.0.0  
 
-* Release Type: Second functional iteration  
+* Release Type: Third functional iteration  
+
+**Functional Requirement Features Included (New in v3.0.0):**
+
+* FR 3.2: Organize resources using tags
+
+* FR 4.2: Sort and filter the dashboard
+
+* FR 5.2: Receive notifications when reminders are due
 
 **Functional Requirement Features Included (New in v2.0.0):**
 
