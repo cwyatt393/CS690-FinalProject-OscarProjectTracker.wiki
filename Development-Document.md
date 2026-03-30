@@ -167,7 +167,7 @@ Contains the DataStore class:
 
 ReminderChecker.cs (Added in V3.0.0)
 
-Contains:
+Contains the ReminderChecker class:
 
 * The automatic reminder‑checking logic
 
