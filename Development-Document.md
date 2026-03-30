@@ -73,6 +73,10 @@ OscarProjectTracker:
 
 > DataStore.cs
 
+> ReminderChecker.cs
+
+> DashboardSorter.cs
+
 Program.cs
 
 Contains:
