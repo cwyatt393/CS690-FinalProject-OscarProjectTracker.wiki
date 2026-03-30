@@ -82,7 +82,9 @@ The application will launch and display the main menu:
 
 7. Set Reminder
 
-8. Exit
+8 View Resource by Tag
+
+9 Exit
 
 You can now use the program normally.
 
@@ -97,6 +99,28 @@ Once running, you can:
 * Add progress notes
 
 * View all hobbies, projects, and notes
+
+* Attach external resources to projects
+
+* Organize resources using tags
+
+* View a dashboard of all active projects
+
+* Sort and filter the dashboard
+
+* Set reminders for projects
+
+* Receive notifications when reminders are due
+
+---
+
+### Additional Features in Version 3.0.0
+
+* Organize resources using tags or folder names
+
+* Sort and filter the dashboard by hobby, priority, or last updated date
+
+* Receive automatic notifications when reminders are due
 
 ### Additional Features in Version 2.0.0
 
@@ -113,6 +137,8 @@ Once running, you can:
 * All data is automatically saved to a file named `data.json` and reloaded on startup  
 
 For detailed instructions, see the User Documentation page.
+
+---
 
 **Troubleshooting**
 
@@ -132,13 +158,23 @@ The program closes immediately
 
 Run it from a terminal instead of double clicking files.
 
+---
+
 **Version Information**
 
 * Application: Oscar’s Hobby Tracker  
 
-* Version: v2.0.0  
+* Version: v3.0.0  
 
-* Release Type: Second functional iteration  
+* Release Type: Third functional iteration  
+
+**Functional Requirement Features Included (New in v3.0.0):**
+
+* FR 3.2: Organize resources using tags
+
+* FR 4.2: Sort and filter the dashboard
+
+* FR 5.2: Receive notifications when reminders are due
 
 **Functional Requirement Features Included (New in v2.0.0):**
 
