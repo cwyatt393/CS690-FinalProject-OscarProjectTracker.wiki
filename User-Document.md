@@ -13,9 +13,15 @@ FR 2.2: Display most recent progress update
 
 FR 3.1: Attach external resources to projects  
 
-FR 4.1: Provide a dashboard listing all active projects  
+FR 3.2: Organize resources using tags  
+
+FR 4.1: Provide a dashboard listing all active projects
+  
+FR 4.2: Sort and filter the dashboard
 
 FR 5.1: Set reminders for hobbies and projects  
+
+FR 5.2: Receive notifications when reminders are due
 
 ---
 
@@ -31,7 +37,8 @@ When you run the application, you will see the main menu:
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option:<br>
  
 Type the number of the option you want to use.
@@ -53,7 +60,8 @@ This feature allows you to add a new hobby such as painting, guitar, woodworking
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option: 1
  
 ### 2.	Type the name of your hobby and hit ENTER.
@@ -89,7 +97,8 @@ Woodworking → “Build small shelf”
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option: 2
  
 A new project menu will then be displayed.
@@ -193,7 +202,8 @@ Progress notes let you record updates, thoughts, or steps completed for a projec
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option: 3
  
 A Hobby menu will then be displayed.
@@ -251,7 +261,8 @@ To see everything, added:
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option: 4
 
 For example:
@@ -289,7 +300,8 @@ Examples include:
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option: 5
 
 ### 2 Select the hobby.
@@ -316,6 +328,38 @@ The resource will be saved under the project and displayed when viewing all hobb
 
 ---
 
+## FR 3.2 — Organize Resources Using Tags
+
+You can now group resources using tags (also called folders).
+
+Tags help you organize links or files by topic, such as “Basics”, “Tools”, “Videos”, or “Guides”.
+
+### How to Add a Tag to a Resource:
+
+Choose “5. Add Resource to Project” from the main menu.
+
+Select the hobby.
+
+Select the project.
+
+Enter the resource label.
+
+Enter the URL or file path.
+
+When prompted, enter a tag (example: “Basics”).
+
+The resource will now be grouped under that tag.
+
+### How to View Resources by Tag:
+
+Choose “9. View Resources by Tag” from the main menu.
+
+Enter the tag name (example: “Basics”).
+
+All matching resources will be displayed.
+
+---
+
 ## FR 4.1: Provide a dashboard listing all active projects
 
 To see all projects:
@@ -329,13 +373,37 @@ To see all projects:
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option: 6
 
 For example:
 
 === Project Dashboard ===<br>
 [Bake] Learn C# (Updated: 03/29/2026 15:31:07)
+
+---
+
+## FR 4.2 — Sort and Filter the Dashboard
+
+The dashboard now supports sorting and filtering to help you quickly find the projects you want.
+
+How to Use Sorting and Filtering:
+
+Choose “6. View Dashboard” from the main menu.
+
+Select one of the following options:
+
+1 Sort by Last Updated<br>
+2 Sort by Priority<br>
+3 Filter by Hobby<br>
+4 Show All Projects
+
+Example:
+
+Sorting by priority will show high‑priority projects first.
+
+Filtering by hobby will show only the projects inside that hobby.
 
 ---
 
@@ -348,7 +416,8 @@ For example:
 5 Add Resource to Project<br>
 6 View Dashboard<br>
 7 Set Reminder<br>
-8 Exit<br>
+8 View Resource by Tag<br>
+9 Exit<br>
 Choose an option: 7
 
 A Hobby menu will then be displayed.
@@ -381,14 +450,35 @@ Reminder set!
 
 You can add as many reminders as you want.
 
+---
+
+## FR 5.2 — Receive Notifications When Reminders Are Due
+
+The system now automatically checks for reminders that are due every time the menu is shown.
+
+If a reminder is due, the system will display a message like:
+
+REMINDER: Practice Guitar — Warm‑up exercises
+
+You do not need to press anything — reminders appear automatically when they are due.
+
+---
 
 **Version Information**
 
 * Application: Oscar’s Hobby Tracker  
 
-* Version: v2.0.0  
+* Version: v3.0.0  
 
-* Release Type: Second functional iteration  
+* Release Type: Third functional iteration  
+
+**SUMMARY OF VERSION 3 FEATURES (New in v3.0.0)**
+
+* Organize resources using tags or folder names
+
+* Sort and filter the dashboard by hobby, priority, or last updated date
+
+* Receive automatic notifications when reminders are due
 
 **SUMMARY OF VERSION 2 FEATURES (New in v2.0.0)**
 
